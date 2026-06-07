@@ -1,0 +1,214 @@
+{
+  "_help": "EDIT THIS FILE TO UPDATE THE WEBSITE. Save & commit on GitHub, the site updates automatically. Keep the quotes, commas and brackets in place. See CONTENT_GUIDE.md for full instructions.",
+
+  "brand": {
+    "shortName": "Two Sisters",
+    "fullName": "Two Sisters Great Farm",
+    "tagline": "Great Farm · Karnataka",
+    "browserTitle": "Two Sisters Great Farm — Goat Breeding & Bakrid Goats · Karnataka",
+    "metaDescription": "Two Sisters Great Farm, Kollegala, Karnataka — a year-round goat breeding setup for farmers and qurbani customers. Pure breeding stock, stud services, kids and Bakrid goats. Bannur, Boer/Boyar, Damascus, Beetal, Sojat, Marwari, Osmanabadi and more."
+  },
+
+  "contact": {
+    "phoneDisplay": "+91 77956 61881",
+    "phoneTel": "+917795661881",
+    "whatsappNumber": "917795661881",
+    "email": "syed9331@gmail.com",
+    "addressLines": [
+      "Two Sisters Great Farm,",
+      "Kunagalli – Surapura Road, Bannisarige,",
+      "Kunagalli, Kollegala, Karnataka 571442"
+    ],
+    "hours": "Every day · 7:00 AM – 7:00 PM",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=Two+Sisters+Great+Farm,+Bannisarige,+Kunagalli,+Kollegala,+Karnataka+571442&z=14&output=embed",
+    "mapLinkUrl": "https://www.google.com/maps/place/Two+Sisters+Great+Farm/@12.095418,77.102115,15z"
+  },
+
+  "form": {
+    "web3FormsAccessKey": "7b3eea02-00e4-4b13-a428-977fd1e58574",
+    "purposes": [
+      { "label": "🧬 Breeding",   "value": "Breeding stock",       "default": true  },
+      { "label": "♂ Stud",        "value": "Stud service",         "default": false },
+      { "label": "🐐 Bakrid",     "value": "Bakrid qurbani goat",  "default": false },
+      { "label": "🏞️ Visit",      "value": "Farm visit",           "default": false }
+    ],
+    "breeds": [
+      "Bannur (Bandur)",
+      "Boer / Boyar",
+      "Damascus (Shami)",
+      "Beetal",
+      "Sojat",
+      "Marwari",
+      "Jakhrana",
+      "Barbari",
+      "Totapari",
+      "Sirohi",
+      "Osmanabadi",
+      "Bidri",
+      "Yelaga",
+      "Open to suggestion"
+    ],
+    "weights": [
+      "Kid (3–6 months)",
+      "Young (6–12 months)",
+      "40 – 50 kg",
+      "50 – 65 kg",
+      "65 – 80 kg",
+      "80 kg & above",
+      "Breeding pair"
+    ]
+  },
+
+  "topbar": {
+    "message": "Open year-round for farmers — breeding stock, stud service & kids available. Advance Bakrid 2027 bookings now open.",
+    "linkText": "Enquire now →",
+    "linkHref": "#booking"
+  },
+
+  "hero": {
+    "eyebrow": "بسم الله الرحمن الرحيم",
+    "headingMain": "A Year-Round Goat Breeding Farm",
+    "headingHighlight": "for Farmers & Families",
+    "lead": "We breed, raise and supply pure-breed exotic and desi goats — visit us any time of the year for breeding stock, stud service, kids, or premium Bakrid qurbani goats. Specialising in <strong>Bannur</strong> &amp; <strong>Boer (Boyar)</strong>.",
+    "stats": [
+      { "value": "15+",   "label": "Years of breeding"  },
+      { "value": "365",   "label": "Open year-round"    },
+      { "value": "5000+", "label": "Happy customers"    }
+    ],
+    "trustBadges": [
+      "✓ Vaccinated",
+      "✓ Documented bloodlines",
+      "✓ Pan-India delivery"
+    ]
+  },
+
+  "formCard": {
+    "eyebrow": "Send us a message",
+    "heading": "Quick Enquiry",
+    "subtitle": "We'll reply on WhatsApp & email within a few hours."
+  },
+
+  "trustStrip": [
+    "Open year-round",
+    "Pure-breed bloodlines",
+    "Vet-certified health",
+    "Natural grass-fed diet",
+    "Pan-India delivery"
+  ],
+
+  "audiences": [
+    {
+      "icon": "🧑‍🌾",
+      "title": "For Farmers & Breeders",
+      "description": "Visit us any time of the year. We supply pure-breed bucks and does, breeding pairs, weaned kids and on-demand stud service. Free consultation on breed selection, feeding and herd management.",
+      "ctaText": "See breeding services →",
+      "ctaHref": "#services"
+    },
+    {
+      "icon": "🕌",
+      "title": "For Bakrid & Qurbani",
+      "description": "Healthy, Shariah-compliant goats for Eid-ul-Adha — hand-picked weights and breeds, pre-booked months in advance, delivered to your doorstep before Eid morning.",
+      "ctaText": "Book a Bakrid goat →",
+      "ctaHref": "#booking",
+      "alt": true
+    }
+  ],
+
+  "about": {
+    "eyebrow": "About the Farm",
+    "headingMain": "A working breeding farm for",
+    "headingHighlight": "farmers, breeders & families",
+    "paragraphs": [
+      "Two Sisters Great Farm has been breeding pure exotic and desi goats for over a decade. We're not a seasonal seller — we're an active, year-round breeding setup. Farmers come to us to source breeding stock, kids and stud service. Families come to us for healthy, hand-raised Bakrid qurbani goats.",
+      "Every animal is raised on a natural diet of grass, fodder and grains — no growth hormones, no shortcuts. Walk-ins are welcome any day of the week."
+    ],
+    "checks": [
+      "Pure-breed lineage with documented bloodlines",
+      "Stud service & breeding pair sales available year-round",
+      "Daily vet check-ups & full vaccination schedule",
+      "Inspected for Shariah qurbani requirements during Bakrid season"
+    ]
+  },
+
+  "services": {
+    "eyebrow": "What We Offer",
+    "heading": "Year-round breeding services + Bakrid bookings",
+    "subheading": "A farm that serves both serious breeders and qurbani families. Walk in any day of the week.",
+    "groups": [
+      {
+        "label": "For Farmers & Breeders",
+        "items": [
+          { "icon": "🧬",  "title": "Breeding Stock Sales",     "description": "Pure-breed bucks, does and breeding pairs of Bannur, Boer (Boyar), Damascus, Beetal, Sojat, Marwari and Osmanabadi — with documented lineage." },
+          { "icon": "♂",   "title": "Stud Service",             "description": "On-demand mating service with our champion bucks. Bring your doe to the farm or arrange transport — proven bloodlines, fair rates." },
+          { "icon": "🐣",  "title": "Kids & Weaners",           "description": "Healthy weaned kids (3–6 months) available throughout the year — ideal for starting or expanding your own herd." },
+          { "icon": "💬",  "title": "Breeding Consultation",    "description": "Free advice on breed selection, feeding regime, vaccination schedule and herd management — from a working farmer, for working farmers." },
+          { "icon": "💉",  "title": "Vet Care & Vaccination",   "description": "Every animal is vaccinated, dewormed and health-certified by a registered vet before it leaves the farm." },
+          { "icon": "🏞️",  "title": "Farm Visits Welcome",       "description": "Open 7 days a week, year-round. Come see the stock, meet the herd, take your time picking. No appointment needed." }
+        ]
+      },
+      {
+        "label": "For Bakrid & Qurbani",
+        "alt": true,
+        "items": [
+          { "icon": "🐐", "title": "Bakrid Qurbani Goats",     "description": "Shariah-compliant goats of various weights and breeds — reserved months in advance for Eid-ul-Adha." },
+          { "icon": "🚚", "title": "Pan-India Delivery",       "description": "Safe, ventilated transport with live updates. Doorstep delivery 1–3 days before Eid morning." },
+          { "icon": "📹", "title": "Live Video Inspection",    "description": "Can't visit the farm before Eid? Pick your goat over a live WhatsApp video call." },
+          { "icon": "🥩", "title": "On-Site Qurbani (Optional)", "description": "Trained butchers available for hygienic on-farm qurbani and meat packing on Eid days." }
+        ]
+      }
+    ]
+  },
+
+  "gallery": {
+    "eyebrow": "Gallery",
+    "heading": "Meet some of our champions",
+    "subheading": "A glimpse of the herd. Tap a card to enquire about a similar goat.",
+    "items": [
+      { "label": "Bannur · 50 kg",     "color1": "#fff",    "color2": "#d9c19a" },
+      { "label": "Boer / Boyar · 95 kg","color1": "#fff",    "color2": "#c4926b" },
+      { "label": "Beetal · 72 kg",     "color1": "#3b2a1a", "color2": "#a87245" },
+      { "label": "Damascus · 85 kg",   "color1": "#c89b6c", "color2": "#7a5230" },
+      { "label": "Sojat · 80 kg",      "color1": "#f0e3c8", "color2": "#b89767" },
+      { "label": "Osmanabadi · 55 kg", "color1": "#1a1a1a", "color2": "#4a3f3a" },
+      { "label": "Pair · Breeding",    "color1": "#5e9778", "color2": "#86b89a" },
+      { "label": "Champion · Show",    "color1": "#0f5132", "color2": "#1e7a4f" }
+    ]
+  },
+
+  "testimonials": {
+    "eyebrow": "Kind Words",
+    "heading": "Trusted by families across India",
+    "items": [
+      {
+        "quote": "Booked a Damascus through video call from Dubai. The goat was even better than the photos — delivered to my family in Hyderabad two days before Eid. Highly recommend.",
+        "author": "— Imran S., Dubai"
+      },
+      {
+        "quote": "Beautiful Beetal pair for breeding. Healthy, well-mannered, and honest pricing. Will be a repeat customer in shaa Allah.",
+        "author": "— Dr. Farhan, Bengaluru"
+      },
+      {
+        "quote": "This was our family's first Bakrid in Karnataka and Two Sisters made it effortless. Vet papers, vaccination, everything in order.",
+        "author": "— Ayesha R., Mumbai"
+      }
+    ]
+  },
+
+  "contactSection": {
+    "eyebrow": "Get in touch",
+    "heading": "Send us an enquiry — or visit the farm",
+    "paragraph": "The fastest way to reach us is the enquiry form above — it lands straight in our inbox <strong>and</strong> on our WhatsApp. Walk-ins are welcome too, 7 days a week.",
+    "ctas": {
+      "primary":      { "text": "📝 Send us an enquiry", "href": "#booking"        },
+      "whatsappText": "Quick WhatsApp",
+      "callText":     "Call",
+      "directionsText":"Directions"
+    },
+    "note": "Fill the enquiry form — we'll receive it by email and WhatsApp, so we never miss a message."
+  },
+
+  "footer": {
+    "blurb": "A year-round goat breeding farm in Kollegala, Karnataka. Specialists in Bannur, Boer (Boyar) and exotic breeds — for farmers, breeders and Bakrid customers.",
+    "tagline": "Built with love for the Two Sisters family."
+  }
+}

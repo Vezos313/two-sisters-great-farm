@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-bind-attr="content:brand.metaDescription" content="" />
+  <meta name="theme-color" content="#0f5132" />
+  <title data-bind="brand.browserTitle">Two Sisters Great Farm</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span data-bind="topbar.message"></span>
+      <a class="topbar__link" data-bind="topbar.linkText" data-bind-attr="href:topbar.linkHref"></a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#home" class="brand" data-bind-attr="aria-label:brand.fullName">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0f5132"/>
+                <stop offset="1" stop-color="#1e7a4f"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="30" fill="url(#g1)"/>
+            <path d="M22 24c-3-3-6-2-6 1s3 6 6 7c-1 5 2 12 10 12s11-7 10-12c3-1 6-4 6-7s-3-4-6-1c-2-3-6-5-10-5s-8 2-10 5z" fill="#fff"/>
+            <circle cx="28" cy="34" r="1.6" fill="#0f5132"/>
+            <circle cx="36" cy="34" r="1.6" fill="#0f5132"/>
+            <path d="M30 40c1 1 3 1 4 0" stroke="#0f5132" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong data-bind="brand.shortName"></strong>
+          <small data-bind="brand.tagline"></small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="#booking">Enquire</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__cta">
+        <a class="btn btn--whatsapp" data-bind-attr="href:_computed.whatsappHeaderUrl" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.21c-.3-.15-1.76-.87-2.04-.97s-.47-.15-.67.15-.77.97-.94 1.17-.35.22-.65.07a8.18 8.18 0 0 1-2.4-1.48 9.05 9.05 0 0 1-1.66-2.07c-.17-.3 0-.46.13-.6.13-.13.3-.35.45-.52a2 2 0 0 0 .3-.5.55.55 0 0 0 0-.52c-.07-.15-.67-1.62-.92-2.22s-.49-.5-.67-.51h-.57a1.1 1.1 0 0 0-.8.37 3.35 3.35 0 0 0-1.05 2.49 5.83 5.83 0 0 0 1.22 3.1 13.36 13.36 0 0 0 5.11 4.51c.71.3 1.27.48 1.7.62a4.12 4.12 0 0 0 1.88.12 3.07 3.07 0 0 0 2.02-1.42 2.5 2.5 0 0 0 .17-1.42c-.07-.12-.27-.2-.57-.34zM16.05 4A12.06 12.06 0 0 0 5.7 22.13L4 28l6.04-1.66A12.06 12.06 0 1 0 16.05 4zm0 22a10.06 10.06 0 0 1-5.13-1.4l-.36-.22-3.58.98.96-3.49-.23-.36A10.06 10.06 0 1 1 16.05 26z"/></svg>
+          WhatsApp
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero with enquiry form -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow" data-bind="hero.eyebrow"></p>
+          <h1>
+            <span data-bind="hero.headingMain"></span><br/>
+            <span class="highlight" data-bind="hero.headingHighlight"></span>
+          </h1>
+          <p class="lead" data-bind-html="hero.lead"></p>
+          <ul class="hero__stats" data-template="hero.stats"></ul>
+          <div class="hero__trust" data-template="hero.trustBadges"></div>
+        </div>
+
+        <!-- Enquiry form -->
+        <div class="hero__form-wrap" id="booking">
+          <div class="form-card">
+            <header class="form-card__header">
+              <p class="eyebrow eyebrow--dark" data-bind="formCard.eyebrow"></p>
+              <h2 data-bind="formCard.heading"></h2>
+              <p class="form-card__subtitle" data-bind="formCard.subtitle"></p>
+            </header>
+
+            <form class="booking__form booking__form--hero" id="bookingForm" novalidate>
+              <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <fieldset class="purpose-group" role="radiogroup" aria-label="I am enquiring about" data-template="form.purposes">
+                <legend>I'm enquiring about</legend>
+              </fieldset>
+
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required placeholder="e.g. Abdullah Khan" />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input id="phone" name="phone" type="tel" required placeholder="+91 9XXXXXXXXX" pattern="^[+0-9 \-]{7,}$" />
+                </div>
+                <div class="field">
+                  <label for="city">City</label>
+                  <input id="city" name="city" type="text" required placeholder="e.g. Bengaluru" />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="breed">Preferred breed</label>
+                  <select id="breed" name="breed" required data-template="form.breeds">
+                    <option value="">Select a breed</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="weight">Weight / age range</label>
+                  <select id="weight" name="weight" required data-template="form.weights">
+                    <option value="">Select range</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="notes">Notes (optional)</label>
+                <textarea id="notes" name="notes" rows="2" placeholder="Anything else — colour, horns, age, herd size, preferred visit day…"></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block">
+                Send enquiry
+              </button>
+              <p class="form-hint" id="formHint" role="status" aria-live="polite">We'll email the farm &amp; open WhatsApp with your details.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust">
+      <div class="container trust__grid" data-template="trustStrip"></div>
+    </section>
+
+    <!-- Two audiences callout -->
+    <section class="audiences">
+      <div class="container audiences__grid" data-template="audiences"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__media">
+          <div class="frame">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="400" height="300" fill="#e8f1ea"/>
+              <path d="M0 220 q100 -60 200 -20 t200 0 V300 H0 Z" fill="#86b89a"/>
+              <path d="M0 250 q100 -40 200 -10 t200 -5 V300 H0 Z" fill="#5e9778"/>
+              <circle cx="320" cy="60" r="28" fill="#ffd97d"/>
+              <rect x="60" y="150" width="120" height="80" fill="#a64b2a"/>
+              <polygon points="60,150 120,110 180,150" fill="#7a3417"/>
+              <rect x="105" y="180" width="30" height="50" fill="#3b2a1a"/>
+              <g transform="translate(220,200)">
+                <ellipse cx="0" cy="0" rx="22" ry="13" fill="#fff" stroke="#3b2a1a"/>
+                <circle cx="-20" cy="-6" r="9" fill="#fff" stroke="#3b2a1a"/>
+                <line x1="-8" y1="10" x2="-8" y2="22" stroke="#3b2a1a" stroke-width="3"/>
+                <line x1="6" y1="10" x2="6" y2="22" stroke="#3b2a1a" stroke-width="3"/>
+              </g>
+              <g transform="translate(280,215)">
+                <ellipse cx="0" cy="0" rx="18" ry="10" fill="#d9b48f" stroke="#3b2a1a"/>
+                <circle cx="-16" cy="-5" r="7" fill="#d9b48f" stroke="#3b2a1a"/>
+                <line x1="-6" y1="8" x2="-6" y2="18" stroke="#3b2a1a" stroke-width="3"/>
+                <line x1="6" y1="8" x2="6" y2="18" stroke="#3b2a1a" stroke-width="3"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="eyebrow eyebrow--dark" data-bind="about.eyebrow"></p>
+          <h2>
+            <span data-bind="about.headingMain"></span>
+            <span class="highlight" data-bind="about.headingHighlight"></span>
+          </h2>
+          <div data-template="about.paragraphs"></div>
+          <ul class="check-list" data-template="about.checks"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark" data-bind="services.eyebrow"></p>
+          <h2 data-bind="services.heading"></h2>
+          <p class="muted" data-bind="services.subheading"></p>
+        </header>
+        <div data-template="services.groups"></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark" data-bind="gallery.eyebrow"></p>
+          <h2 data-bind="gallery.heading"></h2>
+          <p class="muted" data-bind="gallery.subheading"></p>
+        </header>
+        <div class="gallery" data-template="gallery.items"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark" data-bind="testimonials.eyebrow"></p>
+          <h2 data-bind="testimonials.heading"></h2>
+        </header>
+        <div class="testimonials" data-template="testimonials.items"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--dark" id="contact">
+      <div class="container contact">
+        <div class="contact__text">
+          <p class="eyebrow" data-bind="contactSection.eyebrow"></p>
+          <h2 data-bind="contactSection.heading"></h2>
+          <p data-bind-html="contactSection.paragraph"></p>
+
+          <ul class="contact__list">
+            <li>
+              <span aria-hidden="true">📍</span>
+              <div>
+                <strong>Farm address</strong>
+                <span data-bind-html="_computed.addressHtml"></span>
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">📞</span>
+              <div>
+                <strong>Phone / WhatsApp</strong>
+                <a data-bind="contact.phoneDisplay" data-bind-attr="href:_computed.phoneHref"></a>
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <a data-bind="contact.email" data-bind-attr="href:_computed.emailHref"></a>
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">🕒</span>
+              <div>
+                <strong>Open</strong>
+                <span data-bind="contact.hours"></span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact__ctas">
+            <a class="btn btn--gold" data-bind="contactSection.ctas.primary.text" data-bind-attr="href:contactSection.ctas.primary.href"></a>
+            <a class="btn btn--ghost btn--ghost-light" data-bind="contactSection.ctas.whatsappText" data-bind-attr="href:_computed.whatsappShortUrl" target="_blank" rel="noopener"></a>
+            <a class="btn btn--ghost btn--ghost-light" data-bind="contactSection.ctas.callText" data-bind-attr="href:_computed.phoneHref"></a>
+            <a class="btn btn--ghost btn--ghost-light" data-bind="contactSection.ctas.directionsText" data-bind-attr="href:contact.mapLinkUrl" target="_blank" rel="noopener"></a>
+          </div>
+          <p class="contact__note" data-bind="contactSection.note"></p>
+        </div>
+
+        <div class="contact__map">
+          <div class="map-frame">
+            <iframe
+              data-bind-attr="src:contact.mapEmbedUrl"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Farm location on Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <strong data-bind="brand.fullName"></strong>
+        <p data-bind="footer.blurb"></p>
+      </div>
+      <div class="footer__links">
+        <h4>Explore</h4>
+        <a href="#booking">Enquire / Book</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__links">
+        <h4>Connect</h4>
+        <a data-bind-attr="href:_computed.whatsappShortUrl" target="_blank" rel="noopener">WhatsApp</a>
+        <a data-bind-attr="href:_computed.phoneHref">Phone</a>
+        <a data-bind-attr="href:_computed.emailHref">Email</a>
+        <a href="#contact">Visit the farm</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> <span data-bind="brand.fullName"></span>. All rights reserved.</small>
+      <small data-bind="footer.tagline"></small>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="fab-whatsapp" data-bind-attr="href:_computed.whatsappFabUrl" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.21c-.3-.15-1.76-.87-2.04-.97s-.47-.15-.67.15-.77.97-.94 1.17-.35.22-.65.07a8.18 8.18 0 0 1-2.4-1.48 9.05 9.05 0 0 1-1.66-2.07c-.17-.3 0-.46.13-.6.13-.13.3-.35.45-.52a2 2 0 0 0 .3-.5.55.55 0 0 0 0-.52c-.07-.15-.67-1.62-.92-2.22s-.49-.5-.67-.51h-.57a1.1 1.1 0 0 0-.8.37 3.35 3.35 0 0 0-1.05 2.49 5.83 5.83 0 0 0 1.22 3.1 13.36 13.36 0 0 0 5.11 4.51c.71.3 1.27.48 1.7.62a4.12 4.12 0 0 0 1.88.12 3.07 3.07 0 0 0 2.02-1.42 2.5 2.5 0 0 0 .17-1.42c-.07-.12-.27-.2-.57-.34zM16.05 4A12.06 12.06 0 0 0 5.7 22.13L4 28l6.04-1.66A12.06 12.06 0 1 0 16.05 4zm0 22a10.06 10.06 0 0 1-5.13-1.4l-.36-.22-3.58.98.96-3.49-.23-.36A10.06 10.06 0 1 1 16.05 26z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
